@@ -6,7 +6,7 @@ Hanu Agri is an AI-powered Agricultural Demand Prediction System designed to emp
 
 ## 🚀 Live Demo
 
-**Experience the application here:** [Live Demo on Render](https://hanu-agriculture-2.onrender.com)
+**Experience the application here:** [Live Demo on Render](https://hanu-agriculture-2-xlfs.onrender.com/)
 
 ## ✨ Features
 
