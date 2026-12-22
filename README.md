@@ -2,7 +2,7 @@
 
 ![Hanu Agri Banner](frontend/assets/hanu_logo.jpg) <!-- Optional, just pointing to local asset -->
 
-Hanu Agri is an AI-powered Agricultural Demand Prediction System designed to empower Indian farmers with data-driven insights. The platform provides a suite of tools including crop recommendation, price forecasting, fertilizer guidance, disease detection, and market connections, helping farmers maximize their yield and profitability.
+Hanu Agri is an AI-powered Agricultural Demand Prediction System designed to empower Indian farmers with data-driven insights. The platform provides a suite of tools including crop recommendation, price forecasting, fertilizer guidance, disease detection, and market connections, helping farmers maximize their yield and profitability.  
 
 ## 🚀 Live Demo
 
